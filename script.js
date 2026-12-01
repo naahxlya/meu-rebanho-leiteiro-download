@@ -1,7 +1,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    const APP_VERSION = "1.1.0";
+    const APP_VERSION = "1.0.2";
 
     document.querySelectorAll("[data-version]").forEach((element) => {
         element.textContent = APP_VERSION;
